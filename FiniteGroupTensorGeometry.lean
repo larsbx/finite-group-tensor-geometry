@@ -1,2 +1,4 @@
 import FiniteGroupTensorGeometry.FiniteCore
 import FiniteGroupTensorGeometry.HurwitzS3
+import FiniteGroupTensorGeometry.Profile
+import FiniteGroupTensorGeometry.Intersection
