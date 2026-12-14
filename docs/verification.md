@@ -127,3 +127,53 @@ Local Lean 4.34.0-rc2 (pinned toolchain):
 The ordinary central-idempotent reduction argument remains an explicitly
 imported classical proof boundary. No claim of a Lean theorem establishing
 omega>2, universal separation, or an unspecified beta objective.
+
+## Full anchored long-cycle pattern census and general tail comparison
+
+Local Lean 4.34.0-rc2:
+- TailDominance.lean passed. Finite Abel summation and strict equal-mass/
+  zero-base comparisons report propext, Quot.sound; tail injectivity
+  reports propext; strict Boolean checker soundness reports propext,
+  Classical.choice, Quot.sound. The unique-min gap and the exact integer
+  comparison 2^5 < (8-2)^2 report no axioms.
+- AnchoredPatternCertificate.lean, AnchoredPatternData.lean passed:
+  63 positive-pattern literal pure braid witness records (57 uniform,
+  six secondary) and classification row counts checked by kernel decide.
+  Representative witness and row count axioms: propext only.
+- AnchoredCharacterData.lean passed 43 distinct arithmetic table records:
+  15 kernel / 28 compiled native_decide. Separate class-table provenance
+  and the ordinary reduction proof are maintained as above.
+- AnchoredPairData.lean passed: all 12 S5 and 103 S6 distinct profile-vector
+  pairs for each of pure and colored components pass arithmetic checks
+  (propext only); all four pair-count theorems report no axioms.
+  Every one of the 103 strict pairs passes the direct tail guard, and the
+  other 12 satisfy the certified secondary minimum guards.
+
+The finite census scope is 1,216 anchored ordered patterns, 84,618 ordered
+inner classes, 253,854 balanced cuts; two independent fixed-anchor
+enumerations and opposite multiplier subgroup closures. Compressed
+canonical-content digests:
+- S5 8ca4c2a174d33b6db585a6d654138458b7bd94b86663c424d57a3e4cd1a38ff0
+- S6 df76e0e6ee8e848900fbe9732e6c18ed4b32a1e849409288a66282865a2848ce
+
+Pattern classification and negative completeness of the typed carriers
+are the exact Python census/replay; Lean checks the generated positive
+witness arithmetic, literal paths, summary and pair records, not the
+entire enumeration natively. The bound omega<5/2 (from the cited
+published upper bound) and classical character reduction are imported.
+No claim that omega>2.
+
+Final anchored lane: all 20 Python tests passed; generated data binding
+check passed. The full compressed census has an independently replayed
+pair audit with 115 distinct conflicting profile-vector pairs per move
+mode: 103 direct tail/unique-min guards and 12 secondary guards. All
+four pair-count theorems report no axioms; all 230 mode-specific pair
+arithmetic checks pass kernel reduction (propext).
+
+Hosted PR #2 run 49256306465: finite job passed; Lean action failed before
+build because lake-manifest.json was missing. We added the manifest using
+the identical pinned Mathlib revision and its source manifest's transitive
+pins. Local Lake 4.34.0-rc2 accepted the manifest against the source-pinned
+package cache (lake env lean --version exit 0); PR #2 and #3 branches have
+been reconciled. The full hosted Lean build still requires a successful
+rerun. This does not promote the earlier Mathlib-dependent proofs.

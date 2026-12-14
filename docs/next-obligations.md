@@ -39,3 +39,11 @@ ordinary-character/cyclotomic reduction argument natively, derive a
 classification or lower-bound criterion for when balanced split budgets
 force profile collision/separation, and test profile-aware selection
 against the original N5 objective rather than silently changing it.
+
+The general finite tail-dominance criterion and complete S5/S6
+long-cycle-anchored classification are now in the corresponding census
+lane. Next: handle ordered Nielsen types without long cycles via a
+centralizer-based normalization for arbitrary cycle shapes; formalize the
+ordinary-character/cyclotomic reduction, and extend to larger degrees with
+resource-bounded exact certificates. The present count is not an
+unrestricted Nielsen-class result.

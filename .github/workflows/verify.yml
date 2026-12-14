@@ -12,6 +12,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+      - run: python -m fgt.patterns
+      - run: python -m fgt.pattern_audit
+      - run: python -m fgt.lean_pattern_data --check
   lean:
     runs-on: ubuntu-latest
     steps:
@@ -35,3 +38,8 @@ jobs:
           lake env lean FiniteGroupTensorGeometry/SeparationOrbit.lean
           lake env lean FiniteGroupTensorGeometry/SeparationOrbitData.lean
           lake env lean FiniteGroupTensorGeometry/SeparationCharacterData.lean
+          lake env lean FiniteGroupTensorGeometry/TailDominance.lean
+          lake env lean FiniteGroupTensorGeometry/AnchoredPatternCertificate.lean
+          lake env lean FiniteGroupTensorGeometry/AnchoredPatternData.lean
+          lake env lean FiniteGroupTensorGeometry/AnchoredCharacterData.lean
+          lake env lean FiniteGroupTensorGeometry/AnchoredPairData.lean
