@@ -53,3 +53,13 @@ The S3 witness has a complete 24-state Hurwitz orbit, certified in Lean by
 paths and closure under both directions of each generator. There are 12
 states with cut orders (1,6,6) and 12 with (2,6,6). The Python checker fails
 closed on incomplete or forged orbit certificates.
+
+### N5 testbed extension
+
+[Exact S5/S6 Nielsen census](docs/nielsen-s5-s6.md): 10 and 12 ordered
+inner classes respectively; 60 and 72 classes in the enlarged type spaces.
+All 396 balanced cuts carry independently checked group-intersection and
+ordinary character-degree evidence from finite central idempotents.
+Within these specific testbeds, intersection order already determines the
+degree profile. This is a scoped negative result, not a general claim.
+Reproduce with `python -m fgt.census`.

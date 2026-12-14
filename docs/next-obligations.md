@@ -10,7 +10,7 @@
 | FGT-06 | Spectral boundary | Bind to source-pinned Strassen and Wedderburn statements; geometric normalization and modular distinction; no imported proof silently relabeled native |
 | FGT-07 | Shared native machinery | Build and replay pinned finite-math-kernels certified_records adapter, extend into arbitrary precision for profiles; retain independent Python and Lean controls |
 
-Reference scope: synthetic S3/S4 only, not a claim about any existing S5/S6 research data.
+Reference scope: synthetic S3/S4, plus the independently recomputed N5 ordered S5/S6 testbeds and their enlarged type spaces. See docs/nielsen-s5-s6.md.
 
 ## FMK boundary
 
@@ -28,3 +28,5 @@ FGT-05 has an initial exact certificate and adversarial controls for one S3
 orbit; next connect the group/tuple provenance to actual S5/S6 data and
 accept independently certified character degrees per cut. The general
 finite path/closure theorem is not a bound on the size of those orbits.
+
+FGT-04/05: independently replayed degree and orbit certificates for the actual N5 testbed scope and analogous S5 scope. Native group-algebra proof and formal binding of class-table data to Lean remain open; no minimizer or witness-label gate from novelty-lab is closed by these results. Next investigate other conjugacy patterns for order-colliding but degree-distinct cuts.
