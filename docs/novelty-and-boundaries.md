@@ -22,6 +22,15 @@ Search terms included finite group representation zeta/character degrees, Bohr t
 
 ## A concrete negative result
 
-Balanced intersection profiles are **not Hurwitz invariants**. Take a=(23), b=(12) in S3. The tuple (a,b,b,a) generates S3, has product 1 and every entry is a transposition. Its balanced cut intersection orders, counted once per complementary pair, are 1,6,6. Under the elementary Hurwitz move on the first two entries (a,b)->(b,b^-1 a b), the new tuple has orders 2,6,6. Indeed b^-1 a b=(13); one pair generates the subgroup <(12)> and its complement generates S3. The minimum coupling changes from 1 to 2. The move preserves total group, product and multiset of conjugacy classes.
+Balanced intersection profiles are **not Hurwitz invariants**. Take a=(23), b=(12) in S3. The tuple (a,b,b,a) generates S3, has product 1 and every entry is a transposition. Its balanced cut intersection orders, counted once per complementary pair, are 1,6,6. Under the elementary Hurwitz move on the first two entries (a,b)->(b,b^-1 a b), the new tuple has orders 2,6,6. Indeed b^-1 a b=(13); the two pairs in the exceptional cut now both generate a subgroup containing (12). The minimum coupling changes from 1 to 2. The move preserves total group, product and multiset of conjugacy classes.
 
 A profile on a tuple is consequently a state-dependent observable. A candidate braid-orbit invariant is the set or multiset of profiles over the *entire* orbit with certified orbit closure; a partial traversal must be explicitly inconclusive.
+
+### Orbit-level refinement
+
+The complete orbit of this seed under the three Hurwitz generators and their
+inverses has 24 distinct tuples. The finite path-and-closure certificate
+shows exactly 12 tuples of each balanced intersection-order multiset:
+(1,6,6) and (2,6,6). A generic Lean theorem proves the certificate's
+reachability/closure boundary. This is a concrete finite orbit result, not
+a classification of all Nielsen classes.

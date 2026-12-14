@@ -44,3 +44,10 @@ Lean is pinned to v4.34.0-rc2. The separate Mathlib candidate lane is pinned to
 
 [Research gates](docs/next-obligations.md) separate proof, finite replay,
 imported representation theorems and outstanding producer/consumer bindings.
+
+### First complete orbit certificate
+
+The S3 witness has a complete 24-state Hurwitz orbit, certified in Lean by
+paths and closure under both directions of each generator. There are 12
+states with cut orders (1,6,6) and 12 with (2,6,6). The Python checker fails
+closed on incomplete or forged orbit certificates.
