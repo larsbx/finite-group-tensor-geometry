@@ -73,3 +73,14 @@ the unique minimum intersection from S3 to C6 or D8 to C4 × C2 while
 preserving all three cut order/index budgets. All 270 cuts independently
 replay. The formal degree profile, and the unweighted spectral minimum
 when a spectral perimeter above 2 is available, distinguish the witnesses.
+
+### General criterion and complete long-cycle anchored classification
+
+[Anchored pattern classification](docs/anchored-pattern-classification.md):
+finite Abel summation proves strict tail dominance, and cut-order and
+pairwise tail guards certify stability of the minimizing cut. The complete
+anchored family in S5/S6 contains 1,216 ordered patterns, 84,618 inner
+classes and 253,854 cuts. Exactly 57 patterns admit a uniform minimum
+separation witness; six more have profile-only conflicts. All tied-budget
+distinct profile-vector pairs in the declared scope have separate audit
+records and conditional spectral interpretation.
