@@ -31,3 +31,7 @@ jobs:
           lake env lean FiniteGroupTensorGeometry/Intersection.lean
           lake env lean FiniteGroupTensorGeometry/CharacterCertificate.lean
           lake env lean FiniteGroupTensorGeometry/CharacterData.lean
+          lake env lean FiniteGroupTensorGeometry/SeparationWitness.lean
+          lake env lean FiniteGroupTensorGeometry/SeparationOrbit.lean
+          lake env lean FiniteGroupTensorGeometry/SeparationOrbitData.lean
+          lake env lean FiniteGroupTensorGeometry/SeparationCharacterData.lean

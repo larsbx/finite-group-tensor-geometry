@@ -30,3 +30,12 @@ accept independently certified character degrees per cut. The general
 finite path/closure theorem is not a bound on the size of those orbits.
 
 FGT-04/05: independently replayed degree and orbit certificates for the actual N5 testbed scope and analogous S5 scope. Native group-algebra proof and formal binding of class-table data to Lean remain open; no minimizer or witness-label gate from novelty-lab is closed by these results. Next investigate other conjugacy patterns for order-colliding but degree-distinct cuts.
+
+The scoped strict-separation gate now has two explicit equal-budget
+minimum-cut witnesses, independently enumerated complete ordered carriers,
+and source-bound Lean small intersection certificates. See
+docs/equal-budget-separation.md. Next obligations: formalize the
+ordinary-character/cyclotomic reduction argument natively, derive a
+classification or lower-bound criterion for when balanced split budgets
+force profile collision/separation, and test profile-aware selection
+against the original N5 objective rather than silently changing it.

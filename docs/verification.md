@@ -84,3 +84,46 @@ Python acceptance lane. The proof that ordinary central idempotents reduce
 bijectively to the certified family is an explicit mathematical argument
 using the classical imported formula (docs/nielsen-s5-s6.md); its native
 Lean group-algebra formalization remains open.
+
+## Strict-separation witnesses and complete typed ordered carriers
+
+Two independently enumerated ordered inner-class spaces (15 classes in S5,
+75 in S6) each form a single pure-braid component, with 270 balanced cuts and
+65 literal intersection records including noncanonical witness endpoints.
+Both witnesses are in one declared ordered component, and all three cut
+budgets coincide. The minimum intersection is unique and changes from
+S3 to C6 (order 6) or D8 to C4 × C2 (order 8).
+
+Canonical JSON digests:
+- separation-s5-v1: 7d3b64d9f61bf374c0b05042dc3843ba745bcc9e72f1707512cf6e4053f61220
+- separation-s6-v1: 9d5a75b04fed04ab0809ebd1e50914075f7468523cb93dfd1e061944f2e0665a
+
+All 14 Python tests passed, including altered path, incorrect cut, forged
+small-group normal form, substituted same-order intersection, altered
+adjacency and omitted state. Generated Lean source binding replay passed.
+
+Local Lean 4.34.0-rc2 (pinned toolchain):
+- SeparationWitness.lean exit 0. reach_exact uses propext, Quot.sound;
+  pure_paths, small_normal_forms, and all four bound_h5a/b, bound_h6a/b
+  class-table/character checks use propext only. The four small class tables
+  are reconstructed from the actual permutation subsets in Lean.
+  complete_pair_closures, equal_budgets, actual_small_intersections use
+  compiled native_decide (generated native axiom plus propext), not
+  kernel-only reduction. rational_separation uses propext, Classical.choice,
+  Quot.sound (ordinary Lean logical dependencies).
+- SeparationOrbit.lean exit 0, graph_exact uses propext, Quot.sound.
+  SeparationOrbitData.lean exit 0; valid_edges5/6 and closed_graph5/6 use
+  compiled native_decide; all_indices5/6 have the corresponding closure
+  axiom plus propext, Quot.sound. Witness normalization checks use propext.
+  Completeness of the ordered carrier itself uses the independent exact
+  Python enumeration.
+- SeparationCharacterData.lean exit 0; all 31 deduplicated class-table
+  arithmetic records passed; 15 use kernel decide (propext), 16 use compiled
+  native_decide (printed generated native decision axiom plus propext).
+  exactly_one_budget_collision5 and exactly_one_budget_collision6 use
+  kernel reduction and report **no axioms**. That finite statement is over
+  the committed, verified data, not all Nielsen classes.
+
+The ordinary central-idempotent reduction argument remains an explicitly
+imported classical proof boundary. No claim of a Lean theorem establishing
+omega>2, universal separation, or an unspecified beta objective.
