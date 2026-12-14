@@ -29,3 +29,5 @@ jobs:
           lake env lean FiniteGroupTensorGeometry/HurwitzS3.lean
           lake env lean FiniteGroupTensorGeometry/Profile.lean
           lake env lean FiniteGroupTensorGeometry/Intersection.lean
+          lake env lean FiniteGroupTensorGeometry/CharacterCertificate.lean
+          lake env lean FiniteGroupTensorGeometry/CharacterData.lean
