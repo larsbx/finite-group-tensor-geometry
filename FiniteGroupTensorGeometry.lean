@@ -1,0 +1,2 @@
+import FiniteGroupTensorGeometry.FiniteCore
+import FiniteGroupTensorGeometry.HurwitzS3

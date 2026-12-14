@@ -1,0 +1,25 @@
+# Research gate
+
+| ID | Obligation | Acceptance boundary |
+|---|---|---|
+| FGT-01 | Finite moment composition | Core Lean theorem without placeholders and axiom report |
+| FGT-02 | Multivariate prime-coordinate representation | Compile Profile.lean, prove product, at-one and all integer moments; connect with character multiset |
+| FGT-03 | Arbitrary-group tensor support decomposition | Compile Intersection.lean, source-bound coset bijections, coefficientwise identity; bind to abstract tensor/isomorphism and field-generic matrix rank |
+| FGT-04 | Degree certificate producer | Independently check an irreducible character table or split algebra decomposition; reject forged degrees even if sum squares matches |
+| FGT-05 | Nielsen/Hurwitz orbit profiles | Explicit tuple input with ambient group, conjugacy classes, product and generation checks. A move can change the profile: use orbit-level invariant only with closure certificate |
+| FGT-06 | Spectral boundary | Bind to source-pinned Strassen and Wedderburn statements; geometric normalization and modular distinction; no imported proof silently relabeled native |
+| FGT-07 | Shared native machinery | Build and replay pinned finite-math-kernels certified_records adapter, extend into arbitrary precision for profiles; retain independent Python and Lean controls |
+
+Reference scope: synthetic S3/S4 only, not a claim about any existing S5/S6 research data.
+
+## FMK boundary
+
+Pinned https://github.com/larsbx/finite-math-kernels/tree/1848ecc80c7095451b8e7d2a789818df3807be3a .
+The optional fgt/fmk.py adapter uses kernel/certified_records/codec.py at
+blob 924c76e2e17cd7b671ab43190d4200d6f024f94a. Follow that repository's
+build-certified-records-py command; place its kernel directory on PYTHONPATH
+and point CERTIFIED_RECORDS_EXT to the built extension. Validate the 64-bit
+record on both producer and replay. The adapter is not exercised without
+the actual Mojo codec, because a fallback parser would confuse authorities.
+Unbounded profile arithmetic uses Python integers and Lean naturals;
+the transport schema's range is not a bound on the mathematics.

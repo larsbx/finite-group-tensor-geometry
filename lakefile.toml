@@ -1,0 +1,6 @@
+name = "finite-group-tensor-geometry"
+version = "0.1.0"
+defaultTargets = ["FiniteGroupTensorGeometry"]
+
+[[lean_lib]]
+name = "FiniteGroupTensorGeometry"
