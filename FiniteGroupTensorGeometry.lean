@@ -4,3 +4,7 @@ import FiniteGroupTensorGeometry.Profile
 import FiniteGroupTensorGeometry.Intersection
 import FiniteGroupTensorGeometry.CharacterCertificate
 import FiniteGroupTensorGeometry.CharacterData
+import FiniteGroupTensorGeometry.SeparationWitness
+import FiniteGroupTensorGeometry.SeparationOrbit
+import FiniteGroupTensorGeometry.SeparationOrbitData
+import FiniteGroupTensorGeometry.SeparationCharacterData

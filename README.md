@@ -63,3 +63,13 @@ ordinary character-degree evidence from finite central idempotents.
 Within these specific testbeds, intersection order already determines the
 degree profile. This is a scoped negative result, not a general claim.
 Reproduce with `python -m fgt.census`.
+
+### Strict refinement beyond intersection cardinality
+
+[Equal-budget separating witnesses](docs/equal-budget-separation.md):
+two complete ordered pure-braid components (15 classes in S5; 75 in S6)
+contain a single full-budget collision pattern each. A pure move changes
+the unique minimum intersection from S3 to C6 or D8 to C4 × C2 while
+preserving all three cut order/index budgets. All 270 cuts independently
+replay. The formal degree profile, and the unweighted spectral minimum
+when a spectral perimeter above 2 is available, distinguish the witnesses.
