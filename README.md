@@ -17,7 +17,7 @@ spectral normalization. We claim no novelty for those classical ingredients.
 
 - `FiniteCore.lean`: checked list-degree moment product laws, with separate axiom report.
 - `HurwitzS3.lean`: concrete finite move witness; see verification record.
-- `research/candidate/Profile.lean`, `research/candidate/Intersection.lean`: candidate Mathlib-level proof modules;
+- `Profile.lean`, `Intersection.lean`: candidate Mathlib-level proof modules;
   they must compile before promotion.
 - `tests/test_replay.py`: independent enumeration of 30 subgroups of S4 and all
   900 ordered pairs, checking every product coordinate and fiber. Also
@@ -36,10 +36,12 @@ A tuple profile cannot be labeled a braid-orbit invariant.
 python3 -m unittest discover -s tests -v
 lean FiniteGroupTensorGeometry/FiniteCore.lean
 lean FiniteGroupTensorGeometry/HurwitzS3.lean
+lake update
+lake exe cache get
 lake build
 ```
 
-Lean is pinned to v4.34.0-rc2. The separate Mathlib candidate lane is pinned to
+Lean is pinned to v4.34.0-rc2 with Mathlib at
 4edb0dbaa3b3cf729d86d1e2f035474d5ae2ac09.
 
 [Research gates](docs/next-obligations.md) separate proof, finite replay,

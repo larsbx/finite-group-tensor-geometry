@@ -19,6 +19,7 @@ jobs:
       - uses: leanprover/lean-action@v1
         with:
           build: true
+          use-mathlib-cache: true
       - name: Reject placeholders
         run: |
           if grep -En '\b(sorry|admit|axiom)\b' FiniteGroupTensorGeometry/*.lean; then exit 1; fi
@@ -26,3 +27,5 @@ jobs:
         run: |
           lake env lean FiniteGroupTensorGeometry/FiniteCore.lean
           lake env lean FiniteGroupTensorGeometry/HurwitzS3.lean
+          lake env lean FiniteGroupTensorGeometry/Profile.lean
+          lake env lean FiniteGroupTensorGeometry/Intersection.lean
