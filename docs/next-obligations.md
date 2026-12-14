@@ -23,3 +23,8 @@ record on both producer and replay. The adapter is not exercised without
 the actual Mojo codec, because a fallback parser would confuse authorities.
 Unbounded profile arithmetic uses Python integers and Lean naturals;
 the transport schema's range is not a bound on the mathematics.
+
+FGT-05 has an initial exact certificate and adversarial controls for one S3
+orbit; next connect the group/tuple provenance to actual S5/S6 data and
+accept independently certified character degrees per cut. The general
+finite path/closure theorem is not a bound on the size of those orbits.

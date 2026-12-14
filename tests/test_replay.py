@@ -1,6 +1,8 @@
 import unittest
 from fgt.profile import profile, multiply, moment
 from fgt.groups import subgroups, replay, balanced_intersections, subgroup, mul
+from fgt.orbit import produce, verify, move
+from collections import Counter
 
 class Profile(unittest.TestCase):
     def test_degree_controls(self):
@@ -52,6 +54,26 @@ class Intersection(unittest.TestCase):
                 self.assertNotEqual(g,(0,1,2))
         self.assertEqual(sorted(len(h) for _,h in balanced_intersections(t)),[1,6,6])
         self.assertEqual(sorted(len(h) for _,h in balanced_intersections(u)),[2,6,6])
+
+    def test_hurwitz_orbit_closure_and_adversaries(self):
+        a,b=(0,2,1),(1,0,2)
+        seed=(a,b,b,a)
+        status,cert=produce(seed,24)
+        self.assertEqual(status,"candidate")
+        self.assertEqual(len(cert),24)
+        self.assertTrue(verify(seed,cert))
+        hist=Counter(tuple(sorted(len(h) for _,h in balanced_intersections(t))) for t in cert)
+        self.assertEqual(hist,{(1,6,6):12,(2,6,6):12})
+        for t in cert:
+            for m in range(6):
+                self.assertEqual(move(move(t,m),m^1),t)
+        status,partial=produce(seed,23)
+        self.assertEqual(status,"inconclusive")
+        self.assertFalse(verify(seed,partial))
+        t=next(t for t in cert if t != seed)
+        forged=cert.copy(); forged[t]=()
+        self.assertFalse(verify(seed,forged))
+        self.assertFalse(verify(seed,{t:p for t,p in cert.items() if t != seed}))
 
 if __name__=="__main__":
     unittest.main()
